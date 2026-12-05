@@ -19,9 +19,10 @@ Free-City/
 ├── assets/
 │   ├── css/
 │   │   └── style.css          全站共用樣式
-│   ├── js/
-│   │   └── main.js            全站共用互動（導覽列、淡入、API、頁籤）
-│   └── images/                所有網站圖片（logo、頭像、橫幅、icon）
+│   └── js/
+│       └── main.js            全站共用互動（導覽列、淡入、API、頁籤）
+│
+├── all_png/                   所有網站圖片（logo、頭像、橫幅、icon）
 │
 └── pages/
     ├── rule/index.html        伺服器規則
@@ -42,9 +43,9 @@ Free-City/
 
 ## 路徑規範（新增頁面時請遵守）
 
-- 位於根目錄的頁面：`assets/css/style.css`、`assets/js/main.js`、`assets/images/xxx.png`、`pages/rule/`
-- 位於 `pages/<名稱>/` 的頁面：`../../assets/...`、`../../index.html`、`../rule/`、`../commands/`、`../about/`，指到自己則用 `./`
-- 圖片一律放在 `assets/images/`，**不要**在根目錄或頁面資料夾內另存圖片。
+- 位於根目錄的頁面：`assets/css/style.css`、`assets/js/main.js`、`all_png/xxx.png`、`pages/rule/`
+- 位於 `pages/<名稱>/` 的頁面：`../../assets/...`、`../../all_png/...`、`../../index.html`、`../rule/`、`../commands/`、`../about/`，指到自己則用 `./`
+- 圖片一律放在根目錄的 `all_png/`，**不要**在根目錄或頁面資料夾內另存圖片。
 - 所有資源都使用相對路徑，不使用 `/` 開頭或 `localhost` 路徑，確保 GitHub Pages 子路徑（`/Free-City/`）正常運作。
 
 ## 功能
