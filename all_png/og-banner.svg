@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="0%" r="85%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity=".3"/>
+      <stop offset="55%" stop-color="#d4af37" stop-opacity=".06"/>
+      <stop offset="100%" stop-color="#07080c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0d787"/><stop offset="1" stop-color="#9a7b2d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#07080c"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <!-- 金色飾線 -->
+  <line x1="90" y1="88" x2="1110" y2="88" stroke="#d4af37" stroke-opacity=".28"/>
+  <line x1="90" y1="548" x2="1110" y2="548" stroke="#d4af37" stroke-opacity=".28"/>
+  <!-- 徽章 -->
+  <g transform="translate(600 315)">
+    <path d="M0 -150 L138 -115 V-60 C138 15 70 115 0 140 C-70 115 -138 15 -138 -60 V-115 Z" fill="url(#gold)"/>
+    <path d="M0 -128 L120 -97 V-60 C120 8 61 97 0 119 C-61 97 -120 8 -120 -60 V-97 Z" fill="#07080c"/>
+    <path d="M0 -112 L-54 -84 L-10 -62 L-6 -10 L-42 34 L0 14 L42 34 L6 -10 L10 -62 L54 -84 Z" fill="url(#gold)"/>
+  </g>
+  <!-- 標題 -->
+  <text x="600" y="470" text-anchor="middle" font-family="Georgia,'Noto Serif TC',serif" font-size="84" font-weight="700" fill="#f5f2e9" letter-spacing="16">自由領域</text>
+  <text x="600" y="520" text-anchor="middle" font-family="Georgia,serif" font-size="28" letter-spacing="14" fill="#d4af37">LIBERTY ZONE ROLEPLAY</text>
+  <text x="600" y="575" text-anchor="middle" font-family="'Noto Sans TC','Microsoft JhengHei',sans-serif" font-size="19" fill="#8f8a7c" letter-spacing="4">台灣少數「無 FRP」的 Roblox 角色扮演城市</text>
+</svg>
